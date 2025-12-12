@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Casadev Studio — Transforme ton idée en site web puissant</title>
+  <meta name="description" content="Casadev Studio — Création de sites web modernes, design sur mesure et livraison rapide. Contacte-nous sur Instagram." />
+  <!-- Open Graph / Social preview -->
+  <meta property="og:title" content="Casadev Studio — Transforme ton idée en site web puissant" />
+  <meta property="og:description" content="Création de sites pro, design sur mesure, livraison rapide. DM sur Instagram pour commencer." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Casadev+Studio" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom touches */
+    .neon { text-shadow: 0 0 10px rgba(99,102,241,0.6), 0 0 30px rgba(59,130,246,0.25); }
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="bg-[#0b1220] text-gray-100 antialiased leading-relaxed">
+  <header class="max-w-5xl mx-auto p-6 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-700 flex items-center justify-center font-bold">CD</div>
+      <div>
+        <h1 class="text-lg font-semibold">Casadev Studio</h1>
+        <p class="text-xs text-gray-400">Design • Web • Rapide</p>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 text-sm text-gray-300">
+      <a href="#services" class="hover:text-white">Services</a>
+      <a href="#portfolio" class="hover:text-white">Portfolio</a>
+      <a href="#contact" class="hover:text-white">Contact</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-md glass">Menu</button>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+    <section class="grid md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold neon">Transforme ton idée en site web puissant</h2>
+        <p class="mt-4 text-gray-300">Casadev Studio crée des sites modernes, rapides et conçus pour convertir. Idéal pour entrepreneurs, créateurs et petites entreprises.</p>
+        <ul class="mt-6 space-y-2 text-gray-300">
+          <li>• Design sur mesure & responsive</li>
+          <li>• Livraison rapide</li>
+          <li>• Prix accessible — résultats pro</li>
+        </ul>
+        <div class="mt-6 flex gap-4">
+          <a id="ctaDM" href="https://instagram.com/TON_USERNAME" target="_blank" class="px-5 py-3 rounded-lg bg-gradient-to-r from-indigo-600 to-sky-500 font-semibold shadow-lg">DM sur Instagram</a>
+          <a href="#contact" class="px-5 py-3 rounded-lg border border-gray-700">Demander un devis</a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <div class="w-full max-w-md rounded-2xl glass p-6">
+          <h3 class="font-bold text-lg">Offre rapide</h3>
+          <p class="text-sm text-gray-300 mt-2">Landing page professionnelle en 3 jours — à partir de <strong>€99</strong>.</p>
+          <ul class="mt-4 text-gray-300 text-sm">
+            <li>✓ Design responsive</li>
+            <li>✓ Hébergement & maintenance en option</li>
+            <li>✓ Révisions incluses</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block px-4 py-2 rounded-md bg-indigo-600 font-medium">Commencer</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-8">
+      <h3 class="text-2xl font-bold">Services</h3>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="p-5 glass rounded-xl">
+          <h4 class="font-semibold">Site vitrine</h4>
+          <p class="text-sm text-gray-300 mt-2">Présente ton projet avec style et clarté.</p>
+        </div>
+        <div class="p-5 glass rounded-xl">
+          <h4 class="font-semibold">Boutique en ligne</h4>
+          <p class="text-sm text-gray-300 mt-2">Checkout simple, catalogue adaptable.</p>
+        </div>
+        <div class="p-5 glass rounded-xl">
+          <h4 class="font-semibold">Maintenance & SEO</h4>
+          <p class="text-sm text-gray-300 mt-2">Site rapide, visible et sécurisé.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="py-8">
+      <h3 class="text-2xl font-bold">Portfolio</h3>
+      <p class="text-sm text-gray-400 mt-2">Quelques exemples — remplace les images par tes projets.</p>
+      <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="h-40 rounded-lg bg-gray-800 flex items-center justify-center">Image 1</div>
+        <div class="h-40 rounded-lg bg-gray-800 flex items-center justify-center">Image 2</div>
+        <div class="h-40 rounded-lg bg-gray-800 flex items-center justify-center">Image 3</div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-8">
+      <h3 class="text-2xl font-bold">Contact & brief</h3>
+      <p class="text-sm text-gray-300 mt-2">Explique ton projet en quelques lignes — on te répond par DM ou email.</p>
+
+      <form id="contactForm" class="mt-6 grid gap-3 max-w-xl">
+        <input name="name" placeholder="Ton nom" required class="p-3 rounded-md bg-[#071022] border border-gray-700" />
+        <input name="email" type="email" placeholder="Ton email (optionnel)" class="p-3 rounded-md bg-[#071022] border border-gray-700" />
+        <textarea name="brief" placeholder="Décris ton projet en 1-2 phrases" rows="4" class="p-3 rounded-md bg-[#071022] border border-gray-700"></textarea>
+        <div class="flex gap-3">
+          <button type="submit" class="px-4 py-2 rounded-md bg-sky-600 font-medium">Envoyer (mailto)</button>
+          <a id="dmQuick" href="https://instagram.com/TON_USERNAME" target="_blank" class="px-4 py-2 rounded-md border border-gray-700">Envoyer en DM</a>
+        </div>
+        <p class="text-xs text-gray-500">Remplace <code>loay_elghabari</code> par ton nom Instagram dans le code avant de publier.</p>
+      </form>
+    </section>
+
+    <footer class="py-8 text-center text-gray-500 text-sm">
+      © <strong>Casadev Studio</strong> — Design & développement
+    </footer>
+  </main>
+
+  <script>
+    // Mobile menu quick toggle (basic)
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn?.addEventListener('click', ()=>{
+      alert('Menu mobile: utilise les ancres pour naviguer.');
+    });
+
+    // Contact form: open mailto with content
+    document.getElementById('contactForm')?.addEventListener('submit', function(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = encodeURIComponent(form.name.value || 'Client');
+      const email = encodeURIComponent(form.email.value || '');
+      const brief = encodeURIComponent(form.brief.value || '');
+      const subject = encodeURIComponent('Brief — Casadev Studio : ' + name);
+      const body = encodeURIComponent('Nom: ' + name + '\nEmail: ' + email + '\n\nBrief:\n' + brief);
+      const mailto = `mailto:elghabariloay@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = mailto;
+    });
+  </script>
+</body>
+</html>
